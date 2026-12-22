@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ibrahim Eldesouki — Platform & DevOps Engineer specializing in AWS, Kubernetes, CI/CD, Infrastructure as Code, GitOps, observability and security automation.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Ibrahim Eldesouki | Platform & DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">IE</span><span>IBRAHIM<span class="brand-muted">.DEV</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
+      <a class="nav-contact" href="mailto:Ibrahim.hussein.ee@gmail.com">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PLATFORM ENGINEERING · DEVOPS · DEVSECOPS</div>
+        <h1>Building reliable platforms.<br><span class="gradient-text">Automating delivery.</span></h1>
+        <p class="hero-lead">I'm Ibrahim Eldesouki, a Platform &amp; DevOps Engineer focused on cloud-native platforms, Kubernetes operations, infrastructure automation and secure application delivery.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
+          <a class="button button-ghost" href="mailto:Ibrahim.hussein.ee@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Based in Cairo, Egypt</span><span class="meta-dot"></span><span>Open to relocation · Germany</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Platform engineering illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="core-dot"></span><span class="core-dot"></span><span class="core-dot"></span><span class="core-label">PLATFORM / STATUS</span></div>
+          <div class="terminal-line"><span class="terminal-prompt">$</span> kubectl get nodes</div>
+          <div class="terminal-output"><span>NAME</span><span>STATUS</span><span>ROLES</span></div>
+          <div class="terminal-output"><b>eks-worker-01</b><i>Ready</i><span>worker</span></div>
+          <div class="terminal-output"><b>eks-worker-02</b><i>Ready</i><span>worker</span></div>
+          <div class="terminal-divider"></div>
+          <div class="terminal-line"><span class="terminal-prompt">↳</span> delivery pipeline</div>
+          <div class="pipeline"><span>CODE</span><b>→</b><span>BUILD</span><b>→</b><span>SCAN</span><b>→</b><span>DEPLOY</span></div>
+          <div class="terminal-status"><span class="status-led"></span> GitOps reconciliation enabled</div>
+        </div>
+        <div class="floating-tag tag-aws">☁ AWS</div><div class="floating-tag tag-k8s">◈ Kubernetes</div><div class="floating-tag tag-tf">⌘ Terraform</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>4+</strong><span>Years in DevOps &amp; platform engineering</span></div>
+      <div><strong>10+</strong><span>Years in enterprise IT infrastructure</span></div>
+      <div><strong>2</strong><span>AWS EKS clusters operated</span></div>
+      <div><strong>4</strong><span>Environments supported</span></div>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Engineering with an<br><span class="gradient-text">operations mindset.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I work across the platform lifecycle—from infrastructure provisioning and Kubernetes operations to CI/CD, observability, security controls and recovery.</p>
+        <div class="about-detail">
+          <p>My background combines 4+ years of hands-on cloud-native and DevOps work with more than a decade in enterprise infrastructure, networking and security. That operational foundation shapes how I approach platform reliability: automate repeatable work, make systems observable, reduce deployment friction and build security into delivery workflows.</p>
+          <p>At Grinta Food Industries, I operate and maintain two AWS EKS clusters across DEV, QA, STAGING and PROD, supporting application workloads and engineering delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="expertise">
+      <div class="section-heading"><span class="section-index">02 / EXPERTISE</span><h2>Tools I use to build<br><span class="gradient-text">and operate platforms.</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud &amp; Infrastructure</h3><p>AWS · EKS · EC2 · IAM · ECR · S3 · KMS · CloudWatch · CloudTrail</p></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Containers &amp; Orchestration</h3><p>Kubernetes · Docker · Helm · Helmfile · Kustomize · Istio · NGINX</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Infrastructure Automation</h3><p>Terraform · EKS Blueprints · Ansible · Packer · Vagrant · Python · Bash</p></article>
+        <article class="skill-card"><div class="skill-icon">⟳</div><h3>CI/CD &amp; GitOps</h3><p>GitLab CI/CD · Jenkins · Argo CD · GitHub Actions · Groovy Shared Libraries</p></article>
+        <article class="skill-card"><div class="skill-icon">◉</div><h3>Observability &amp; Reliability</h3><p>Prometheus · Grafana · Alertmanager · Elastic Stack · APM · Kasten K10</p></article>
+        <article class="skill-card"><div class="skill-icon">⌑</div><h3>Security &amp; Governance</h3><p>Trivy · SAST / DAST / SCA · OPA Gatekeeper · RBAC · Secrets Manager · CIS Benchmarks · mTLS</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading projects-heading"><div><span class="section-index">03 / SELECTED WORK</span><h2>Projects &amp; <span class="gradient-text">labs.</span></h2></div><p>15 public repositories covering cloud infrastructure, Kubernetes, delivery automation, security and observability.</p></div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All <span>15</span></button>
+        <button class="filter" data-filter="platform">Platform &amp; Kubernetes</button>
+        <button class="filter" data-filter="automation">IaC &amp; Automation</button>
+        <button class="filter" data-filter="delivery">CI/CD &amp; DevSecOps</button>
+        <button class="filter" data-filter="observability">Observability &amp; Resilience</button>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card featured" data-category="platform"><div class="project-top"><span class="project-type">FLAGSHIP · MICROSERVICES</span><span class="project-number">01</span></div><h3>Online Boutique — Application</h3><p>Microservices e-commerce application with service-specific source code and a CI pipeline for testing, security scanning, image build and GitOps hand-off.</p><div class="tags"><span>Microservices</span><span>Docker</span><span>GitLab CI</span><span>gRPC</span></div><a href="https://github.com/ibrahimeldesouki7/online-boutique" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card featured" data-category="platform"><div class="project-top"><span class="project-type">FLAGSHIP · GITOPS</span><span class="project-number">02</span></div><h3>Online Boutique — GitOps</h3><p>Companion deployment repository for declarative Kubernetes delivery, environment configuration and Argo CD-based reconciliation.</p><div class="tags"><span>Argo CD</span><span>Kubernetes</span><span>Kustomize</span><span>GitOps</span></div><a href="https://github.com/ibrahimeldesouki7/online-boutique-gitops" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="platform automation"><div class="project-top"><span class="project-type">CLOUD PLATFORM</span><span class="project-number">03</span></div><h3>AWS EKS Infrastructure</h3><p>Infrastructure repository associated with the EKS platform work. Review the implementation and add a complete README/architecture overview.</p><div class="tags"><span>AWS</span><span>EKS</span><span>Terraform</span></div><a href="https://github.com/ibrahimeldesouki7/infra-automation-eks" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="automation"><div class="project-top"><span class="project-type">INFRASTRUCTURE AS CODE</span><span class="project-number">04</span></div><h3>AWS Infrastructure Automation</h3><p>Terraform-managed AWS resources including VPC networking, EC2 instances, IAM roles and policies, with environment-driven configuration.</p><div class="tags"><span>Terraform</span><span>AWS VPC</span><span>EC2</span><span>IAM</span></div><a href="https://github.com/ibrahimeldesouki7/aws-infrastructure-automation" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="delivery"><div class="project-top"><span class="project-type">SECURITY AUTOMATION</span><span class="project-number">05</span></div><h3>Juice Shop DevSecOps Pipeline</h3><p>Repository intended for a DevSecOps pipeline around OWASP Juice Shop. The current README is upstream application documentation and should be replaced with your pipeline-specific guide.</p><div class="tags"><span>DevSecOps</span><span>OWASP Juice Shop</span><span>CI/CD</span><span>Scanning</span></div><a href="https://github.com/ibrahimeldesouki7/juice-shop-devsecops-pipeline" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="delivery"><div class="project-top"><span class="project-type">REUSABLE PIPELINES</span><span class="project-number">06</span></div><h3>Jenkins Shared Library</h3><p>Reusable Groovy pipeline steps for Maven builds, version management, Docker image delivery and deployment workflows.</p><div class="tags"><span>Jenkins</span><span>Groovy</span><span>Maven</span><span>Docker</span></div><a href="https://github.com/ibrahimeldesouki7/jenkins_shared_library" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="automation"><div class="project-top"><span class="project-type">CONFIGURATION MANAGEMENT</span><span class="project-number">07</span></div><h3>Ansible — Nexus Deployment</h3><p>Idempotent Ansible automation for installing and configuring Sonatype Nexus Repository Manager 3 on Linux hosts.</p><div class="tags"><span>Ansible</span><span>Linux</span><span>Nexus</span><span>GitLab CI</span></div><a href="https://github.com/ibrahimeldesouki7/ansible-nexus-deployment" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="automation"><div class="project-top"><span class="project-type">INFRASTRUCTURE AS CODE</span><span class="project-number">08</span></div><h3>Terraform AWS Labs</h3><p>Progressive Terraform exercises covering VPCs, subnets, EC2, reusable modules, provisioners and an EKS-focused stage.</p><div class="tags"><span>Terraform</span><span>AWS</span><span>VPC</span><span>EKS</span></div><a href="https://github.com/ibrahimeldesouki7/terraform-aws-infrastructure-labs" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="delivery"><div class="project-top"><span class="project-type">APPLICATION DELIVERY</span><span class="project-number">09</span></div><h3>Java Maven CI/CD</h3><p>Spring Boot application used to demonstrate Maven builds, tests, Docker packaging, Jenkins automation and cloud deployment workflows.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Maven</span><span>Jenkins</span></div><a href="https://github.com/ibrahimeldesouki7/java-maven-devops-pipeline" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="platform"><div class="project-top"><span class="project-type">KUBERNETES LABS</span><span class="project-number">10</span></div><h3>Kubernetes Hands-on Labs</h3><p>Practical labs for workloads, Services, Ingress, ConfigMaps, Secrets, storage, private ECR images, Helm and Helmfile deployments.</p><div class="tags"><span>Kubernetes</span><span>Helm</span><span>Helmfile</span><span>ECR</span></div><a href="https://github.com/ibrahimeldesouki7/kubernetes-project" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="automation"><div class="project-top"><span class="project-type">CLOUD AUTOMATION</span><span class="project-number">11</span></div><h3>Python Cloud Automation</h3><p>Python and Boto3 exercises for EC2/EKS checks, EBS snapshot workflows, API requests and cloud operations automation.</p><div class="tags"><span>Python</span><span>Boto3</span><span>AWS</span><span>Terraform</span></div><a href="https://github.com/ibrahimeldesouki7/python-cloud-automation" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="platform"><div class="project-top"><span class="project-type">NETWORKING &amp; DELIVERY</span><span class="project-number">12</span></div><h3>NGINX Reverse Proxy &amp; Load Balancing</h3><p>NGINX reverse proxy with TLS termination and round-robin load balancing across three containerized Node.js services.</p><div class="tags"><span>NGINX</span><span>Docker Compose</span><span>Node.js</span><span>TLS</span></div><a href="https://github.com/ibrahimeldesouki7/nginx-reverse-proxy-load-balancing" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="observability"><div class="project-top"><span class="project-type">BACKUP &amp; RECOVERY</span><span class="project-number">13</span></div><h3>Kubernetes Backup &amp; Disaster Recovery</h3><p>Kasten K10 deployment and backup/restore exercises for Minikube and AWS EKS, with Terraform-managed AWS storage components.</p><div class="tags"><span>Kasten K10</span><span>EKS</span><span>S3</span><span>Terraform</span></div><a href="https://github.com/ibrahimeldesouki7/kubernetes-backup-disaster-recovery" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="observability"><div class="project-top"><span class="project-type">LOGGING &amp; APM</span><span class="project-number">14</span></div><h3>Elastic Stack on Kubernetes</h3><p>Elastic Cloud on Kubernetes with Elasticsearch, Kibana and APM instrumentation for application telemetry, tracing and structured logs.</p><div class="tags"><span>ECK</span><span>Elasticsearch</span><span>Kibana</span><span>APM</span></div><a href="https://github.com/ibrahimeldesouki7/kubernetes-elastic-stack-observability" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+        <article class="project-card" data-category="observability"><div class="project-top"><span class="project-type">METRICS &amp; ALERTING</span><span class="project-number">15</span></div><h3>Prometheus Kubernetes Observability</h3><p>Prometheus Operator, Alertmanager, ServiceMonitors, PrometheusRules, Redis exporter and custom application metrics.</p><div class="tags"><span>Prometheus</span><span>Alertmanager</span><span>Grafana</span><span>Redis Exporter</span></div><a href="https://github.com/ibrahimeldesouki7/kubernetes-prometheus-observability" target="_blank" rel="noopener">View repository <b>↗</b></a></article>
+      </div>
+      <div class="github-cta"><div><span class="section-index">MORE CODE · MORE CONTEXT</span><h3>Explore all repositories on GitHub.</h3></div><a class="button button-ghost" href="https://github.com/ibrahimeldesouki7" target="_blank" rel="noopener">Visit GitHub profile ↗</a></div>
+    </section>
+
+    <section class="section-wrap section-block" id="experience">
+      <div class="section-heading"><span class="section-index">04 / EXPERIENCE</span><h2>From infrastructure<br>operations to <span class="gradient-text">cloud platforms.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">2022 — PRESENT</div><div><h3>DevOps / DevSecOps Engineer <span>· Grinta Food Industries</span></h3><p>Operate two AWS EKS clusters across DEV, QA, STAGING and PROD. Maintain CI/CD and GitOps workflows, automate infrastructure with Terraform and Ansible, improve observability, and apply platform security controls including RBAC, CIS-aligned hardening, Istio mTLS, centralized secrets and Kubernetes backup/DR.</p><div class="tags"><span>AWS EKS</span><span>Terraform</span><span>Argo CD</span><span>Prometheus</span><span>Istio</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2020 — 2022</div><div><h3>Network &amp; Systems Engineer <span>· Grinta Food Industries</span></h3><p>Maintained factory and enterprise infrastructure, including servers, switching and wireless connectivity; supported backup, high availability and disaster recovery.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2019 — 2021</div><div><h3>Co-Founder &amp; IT Lead (Part-Time) <span>· WIN-ME Company</span></h3><p>Managed IT infrastructure and security operations for a multi-branch retail business, including secure networks, surveillance and on-premises systems.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2017 — 2019</div><div><h3>Network &amp; Security Engineer <span>· QuadraTech (Cisco Partner)</span></h3><p>Delivered enterprise networking and security solutions, including firewalls, VPNs, routing, switching and wireless network design.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2012 — 2017</div><div><h3>Radio Network Optimization Engineer</h3><p>Worked on 2G/3G radio network optimization, rollout, installation and performance improvement.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block education">
+      <div><span class="section-index">05 / EDUCATION</span><h2>Foundation &amp; <span class="gradient-text">continuous learning.</span></h2></div>
+      <div class="education-card"><div><span class="edu-label">EDUCATION</span><h3>Bachelor’s Degree in Electronics &amp; Telecommunications Engineering</h3><p>2011</p></div><div><span class="edu-label">CERTIFICATION</span><h3>Certified Kubernetes Administrator (CKA)</h3><p>In progress</p></div><div><span class="edu-label">LANGUAGES</span><h3>Arabic · English · German</h3><p>Native · Professional working proficiency · B2 certified</p></div></div>
+    </section>
+
+    <section class="contact-section">
+      <div class="section-wrap contact-inner"><span class="section-index">06 / CONTACT</span><h2>Let’s build something<br><span class="gradient-text">reliable together.</span></h2><p>Open to Platform Engineering, DevOps, SRE and DevSecOps opportunities, including relocation.</p><div class="hero-actions"><a class="button button-primary" href="mailto:Ibrahim.hussein.ee@gmail.com">Email Ibrahim ↗</a><a class="button button-ghost" href="https://github.com/ibrahimeldesouki7" target="_blank" rel="noopener">GitHub ↗</a></div><div class="contact-details"><span>Cairo, Egypt</span><a href="tel:+201001261864">+20 100 126 1864</a><a href="mailto:Ibrahim.hussein.ee@gmail.com">Ibrahim.hussein.ee@gmail.com</a></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="section-wrap"><span>© <span id="year"></span> Ibrahim Eldesouki</span><span>Designed for clarity. Built for the cloud.</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
